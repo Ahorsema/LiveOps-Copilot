@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "LiveOps Copilot Pro · 直播策略工作台",
+  "version": "1.1.0",
+  "description": "真实直播评论、语音转写、运营策略沙盘与桂林阳朔旗舰案例。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LiveOps Copilot Pro"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "http://127.0.0.1:8765/*"
+  ],
+  "version_name": "Pro 1.1.0 · 旗舰案例版"
+}

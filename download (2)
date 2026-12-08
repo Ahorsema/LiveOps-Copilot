@@ -1,0 +1,36 @@
+# Local configuration and key material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime and model files
+.venv/
+venv/
+asr-venv-*/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.cache/
+*.onnx
+*.safetensors
+*.gguf
+
+# Generated archives, captures and editor files
+/dist/
+*.zip
+*.log
+*.tmp
+*.wav
+*.jsonl
+*.srt
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
